@@ -2,7 +2,7 @@ spring:
   data:
     mongodb:
       embedded:
-        version: 5.0.14
+        version: 4.7.0
       database: ecommerce_db
 server:
   port: 8080
